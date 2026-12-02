@@ -1,63 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta property="type" content="website">
-  <meta property="title" content="Backend Software Engineer">
-  <meta property="description" name="description" content="No god, no deity, no human.">
-  <meta property="og:image"
-    content="https://media.discordapp.net/attachments/1075702378235449398/1131684160306679970/tmpf6x_oqh3.png">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/png" sizes="256x256" href="/favicon-256x256.png">
-  <link rel="icon" type="image/png" sizes="128x128" href="/favicon-128x128.png">
-  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png">
-  <meta name="viewport" content="width=device-width">
-  <link rel="canonical" href="https://deitylamb.me" />
-  <meta name='freelancehunt' content='83f143d42a524ef' />
-  <link rel="stylesheet" href="./style.css">
-  <title>Oleksii</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oleksii Rakytiansky</title>
+<meta name="description" content="Backend Software Engineer located in Kyiv.">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://deitylamb.dev">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="128x128" href="/favicon-128x128.png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="freelancehunt" content="83f143d42a524ef">
+<style>
+body {
+  max-width: 72ch;
+  margin: 40px auto;
+  padding: 0 16px;
+  background: #161616;
+  color: #d8d8d8;
+  font: 15px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+a { color: #9ec5ff; text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+a:visited { color: #c9a8ff; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 15px; margin: 44px 0 10px; text-transform: uppercase; }
+p { margin: 0 0 12px; }
+pre { border-radius: 4px; font-size: 13px; color: #c8c8c8; background: #202020; padding: 10px 12px; overflow-x: auto; margin: 0 0 12px; }
+table { border-collapse: collapse; margin: 0 0 12px; }
+td { padding: 4px 0; vertical-align: baseline; border-top: 1px solid #2a2a2a; }
+tr:first-child td { border-top: 0; }
+td:first-child { padding-right: 3ch; white-space: nowrap; }
+td + td { font-size: 13px; }
+@media (max-width: 480px) { td:first-child { padding-right: 1.5ch; } }
+.dim { color: #8a8a8a; }
+code { font: inherit; font-size: 13px; white-space: nowrap; color: #c4a98a; background: #202020; padding: 1px 5px; border-radius: 3px; }
+* { scrollbar-width: thin; scrollbar-color: #444 transparent; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #444; }
+::-webkit-scrollbar-track { background: transparent; }
+.code { position: relative; margin: 0 0 12px; }
+.code pre { margin: 0; padding-right: 44px; }
+.copy {
+  position: absolute; top: 50%; right: 8px; transform: translateY(-50%);
+  display: grid; place-items: center; width: 26px; height: 24px; padding: 0;
+  color: #8a8a8a; background: #2a2a2a; border: 0; border-radius: 3px; cursor: pointer;
+}
+.copy svg { width: 14px; height: 14px; }
+.copy:hover { color: #d8d8d8; }
+.copy:focus-visible { outline: 1px solid #9ec5ff; }
+pre .o { color: #8a8a8a; }
+pre .t { color: #e5c07b; }
+hr { border: 0; border-top: 1px solid #2a2a2a; margin: 44px 0 12px; }
+</style>
 </head>
-
 <body>
-  <canvas id="cube"
-    style="height: 100%; width: 100%; display: block; position: absolute; background: #0f0f0f;"></canvas>
-  <main style="z-index: 20;">
-    <div>
-      <h1>
-        Oleksii Rakytiansky
-      </h1>
-      <h2>
-        Backend Software Engineer skilled in
-        <a class="link" href="https://www.typescriptlang.org/" target="_blank" style="color: #0176c5">TypeScript</a>
-        / <a class="link" href="https://javascript.com/" target="_blank" style="color: #e8d44d">JavaScript</a>,
-        from <a class="link" href="https://ukraine.ua/imagebank-tag/kyiv/" target="_blank">Kyiv</a> 
-      </h2>
-    </div>
+<main>
 
-    <div class='social-buttons'>
-      <a class="social-button" id="tg" href="https://t.me/deitylamb">
-        <img src="assets/telegram.svg" class="logo" alt="telegram logo">
-      </a>
+<h1>Oleksii Rakytiansky</h1>
+<p class="dim">Backend Software Engineer located in Kyiv</p>
+<p><a href="https://github.com/deitylamb">GitHub</a> | <a href="https://t.me/rakytiansky">Telegram</a> | <a href="https://twitter.com/deitylamb">Twitter</a> | <a href="https://discord.gg/Cymesy6cFD">Discord</a></p>
 
-      <a class="social-button" id="tw" href="https://twitter.com/deitylamb">
-        <img src="assets/twitter.svg" class="logo" alt="twitter logo">
-      </a>
+<h2>Contact</h2>
+<p>The fastest way to reach me is Telegram; for anything long-form, email.</p>
+<div class="code"><pre>rakytiansky@gmail.com</pre></div>
 
-      <a class="social-button" id="gh" href="https://github.com/deitylamb">
-        <img src="assets/github.svg" class="logo" alt="github logo">
-      </a>
+</main>
 
-      <a class="social-button" id="ds" href="https://discord.gg/Cymesy6cFD">
-        <img src="assets/discord.svg" class="logo" alt="discord logo">
-      </a>
-    </div>
-  </main>
-  <script type="module" src="main.js"></script>
-  <script type="module" src="gradient.js"></script>
-  <script type="module" src="cube.js"></script>
+<footer>
+<hr>
+<p class="dim">Kyiv, Ukraine. deitylamb.dev</p>
+</footer>
+
+<script>
+// A copy button on each code block.
+const icon = (path) =>
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
+const COPY = icon('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>');
+const DONE = icon('<path d="M5 12l5 5L20 7"/>');
+const FAILED = icon('<path d="M6 6l12 12M18 6L6 18"/>');
+for (const block of document.querySelectorAll(".code")) {
+  const button = document.createElement("button");
+  button.className = "copy";
+  button.type = "button";
+  button.title = "Copy";
+  button.setAttribute("aria-label", "Copy");
+  button.innerHTML = COPY;
+  button.addEventListener("click", async () => {
+    const text = block.querySelector("pre").textContent.replace(/^\/\/.*\n/, "");
+    try {
+      await navigator.clipboard.writeText(text);
+      button.innerHTML = DONE;
+      button.setAttribute("aria-label", "Copied");
+    } catch {
+      button.innerHTML = FAILED;
+      button.setAttribute("aria-label", "Couldn't copy");
+    }
+    setTimeout(() => {
+      button.innerHTML = COPY;
+      button.setAttribute("aria-label", "Copy");
+    }, 1500);
+  });
+  block.append(button);
+}
+</script>
 </body>
-
 </html>
